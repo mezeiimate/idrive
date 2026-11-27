@@ -15,6 +15,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.3.0",
+          "buildVersion": "6",
+          "date": "2026-11-27",
+          "localizedDescription": "iDrive 0.3.0 (6)",
+          "downloadURL": "https://github.com/mezeiimate/idrive/releases/download/v0.3.0/iDrive.ipa",
+          "size": 2238772,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "4",
           "date": "2026-11-27",
