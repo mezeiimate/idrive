@@ -1,0 +1,30 @@
+{
+  "name": "iDrive",
+  "identifier": "com.mezeiimate.idrive.source",
+  "sourceURL": "https://raw.githubusercontent.com/mezeiimate/idrive/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/mezeiimate/idrive/main/icon.png",
+  "apps": [
+    {
+      "name": "iDrive",
+      "bundleIdentifier": "com.mezeiimate.idrive",
+      "developerName": "mezeiimate",
+      "subtitle": "Járműköltség- és szerviznapló",
+      "localizedDescription": "Saját tankolás-, töltés-, szerviz- és költségnapló.",
+      "iconURL": "https://raw.githubusercontent.com/mezeiimate/idrive/main/icon.png",
+      "tintColor": "#007AC7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "2",
+          "date": "2026-11-27",
+          "localizedDescription": "iDrive 0.1.0 (2)",
+          "downloadURL": "https://github.com/mezeiimate/idrive/releases/download/v0.1.0/iDrive.ipa",
+          "size": 1127124,
+          "minOSVersion": "18.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
